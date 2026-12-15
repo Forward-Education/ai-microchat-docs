@@ -2,10 +2,15 @@
 layout: layouts/changelog.njk
 title: Changelog
 description: Notable changes, improvements, and fixes to MicroChat.
-lastUpdated: 2026-11-24
+lastUpdated: 2026-12-15
 
 permalink: /changelog/
 ---
+
+## 2026-12-15 - Version 2.8.0
+
+- Changed: sign in and registration updated
+- Changed: translation fixes and regionalized languages
 
 ## 2026-11-24 - Version 2.7.0
 
