@@ -1,7 +1,7 @@
 ---
 title: Security & Bug Bounty Program
 description: How to report security vulnerabilities in MicroChat and our responsible disclosure policy.
-lastUpdated: 2026-10-22
+lastUpdated: 2026-12-15
 permalink: /bug-bounty/
 ---
 
@@ -37,6 +37,7 @@ The following assets and vulnerability types are eligible for the program:
 **Applications & Domains**
 
 - `microchat.co` and all subdomains
+- `auth.forwardedu.com`
 - MicroChat web application (student and teacher interfaces)
 - Authentication and session management systems
 
@@ -60,7 +61,7 @@ The following are **not** eligible for rewards and may result in disqualificatio
 
 - Denial of Service (DoS/DDoS) attacks
 - Spam or social engineering attacks
-- Phishing that's hosted outside of microchat.co domains, such as mimicry or embedding, unless it exploits a flaw in MicroChat itself (e.g. an open redirect or clickjacking that performs an action in the user's account)
+- Phishing that's hosted outside of the domains listed under [Applications & Domains](#in-scope), such as mimicry or embedding, unless it exploits a flaw in MicroChat itself (e.g. an open redirect or clickjacking that performs an action in the user's account)
 - Physical security issues
 - Vulnerabilities in third-party services or libraries (report those upstream)
 - Issues requiring unlikely user interaction (e.g., self-XSS)
